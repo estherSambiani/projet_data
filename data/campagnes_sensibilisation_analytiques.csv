@@ -1,0 +1,91 @@
+campagne_id,date_debut,commune_id,theme,canal_diffusion,budget_fcfa,personnes_touchees,interactions,clics_ou_inscriptions,organisateur,commune,prefecture,region,population_estimee,taux_urbanisation_pct,distance_lome_km,couverture_4g_pct,couverture_internet_fixe_pct,debit_median_mbps,indice_accessibilite_numerique,annee_mesure
+CMP001,2026-10-25,COM056,Paiement en ligne,Télévision,2351884.0,14916,4817,2684,Collectivité locale,Tchamba-3,Tchamba,Centrale,153724,21.3,483.8,34.3,18.0,7.199999999999999,23.0,2026
+CMP002,2025-04-28,COM002,Sensibilisation e-services,Télévision,3109982.0,12670,1099,258,Collectivité locale,Golfe-2,Golfe,Maritime,177506,44.4,470.3,47.3,7.3,3.0,32.1,2024
+CMP003,2025-12-04,COM088,Accompagnement usagers,Radio,3285761.0,8200,2217,1534,Administration partenaire,Oti-3,Oti,Savanes,88885,20.4,41.0,48.2,10.9,4.6,39.9,2024
+CMP004,2025-10-01,COM045,Sécurité numérique,Télévision,2308849.0,8024,1210,132,Administration partenaire,Tchaoudjo-2,Tchaoudjo,Centrale,134537,71.7,12.9,72.4,7.3,2.4,24.7,2025
+CMP005,2025-09-05,COM094,Sécurité numérique,SMS,106551.0,4110,833,225,Administration partenaire,Kpendjal-4,Kpendjal,Savanes,40249,16.2,468.4,75.6,28.8,7.6,70.7,2026
+CMP006,2025-06-21,COM100,Paiement en ligne,Radio,1281519.0,13556,2925,363,Collectivité locale,Cinkassé-3,Cinkassé,Savanes,174468,46.1,506.6,99.0,27.1,14.2,80.5,2024
+CMP007,2026-11-20,COM029,Accompagnement usagers,Réseaux sociaux,726824.0,8415,868,502,Prestataire,Kpélé-1,Kpélé,Plateaux,121183,31.1,490.8,80.0,16.7,11.1,51.1,2025
+CMP008,2025-11-11,COM095,Sécurité numérique,Sensibilisation terrain,1994720.0,17268,5286,2058,Prestataire,Tandjouaré-1,Tandjouaré,Savanes,118959,33.1,446.8,45.1,16.7,4.7,27.8,2025
+CMP009,2025-02-15,COM068,Paiement en ligne,Télévision,1333818.0,10099,2493,407,Togo AI Lab,Dankpen-1,Dankpen,Kara,131698,86.5,72.6,30.7,6.2,4.9,37.3,2026
+CMP010,2025-10-19,COM012,Sécurité numérique,Sensibilisation terrain,4151968.0,17296,4932,2750,Collectivité locale,Yoto-1,Yoto,Maritime,143229,11.3,63.8,59.5,9.7,5.1,33.9,2024
+CMP011,2025-01-12,COM078,Sensibilisation e-services,Sensibilisation terrain,3540437.0,7561,386,45,Collectivité locale,Assoli-1,Assoli,Kara,53737,49.6,454.5,44.6,15.6,4.6,38.5,2024
+CMP012,2025-09-13,COM086,Sécurité numérique,Sensibilisation terrain,3362566.0,1123,385,81,Prestataire,Oti-1,Oti,Savanes,69401,56.4,552.1,65.1,23.5,8.1,53.8,2026
+CMP013,2025-12-21,COM021,Création de compte,Radio,2212709.0,10791,694,187,Collectivité locale,Ogou-1,Ogou,Plateaux,35592,45.1,118.7,51.2,12.3,10.7,34.1,2025
+CMP014,2025-02-26,COM011,Sécurité numérique,Radio,4133309.0,16895,6163,913,Togo AI Lab,Vo-4,Vo,Maritime,140559,40.2,370.9,17.5,14.5,0.2,0.0,2026
+CMP015,2025-11-28,COM045,Paiement en ligne,Radio,670999.0,16612,5990,1236,Prestataire,Tchaoudjo-2,Tchaoudjo,Centrale,134537,71.7,12.9,72.4,7.3,2.4,24.7,2025
+CMP016,2025-01-06,COM098,Paiement en ligne,SMS,2175181.0,11464,1130,369,Collectivité locale,Cinkassé-1,Cinkassé,Savanes,166171,73.0,576.2,59.2,18.1,7.8,49.7,2025
+CMP017,2025-05-12,COM060,Paiement en ligne,SMS,2749197.0,324,91,53,Prestataire,Kozah-1,Kozah,Kara,97950,24.6,291.1,19.5,4.7,5.2,6.5,2024
+CMP018,2025-04-06,COM092,Sécurité numérique,Sensibilisation terrain,3004119.0,8513,1385,226,Togo AI Lab,Kpendjal-2,Kpendjal,Savanes,72549,67.2,615.9,54.0,20.6,9.0,30.1,2025
+CMP019,2025-06-22,COM001,Sécurité numérique,Télévision,2175181.0,12274,501,308,Togo AI Lab,Golfe-1,Golfe,Maritime,27696,30.8,487.0,63.8,26.7,9.2,56.3,2024
+CMP020,2026-11-12,COM056,Création de compte,SMS,305585.0,16906,3315,843,Prestataire,Tchamba-3,Tchamba,Centrale,153724,21.3,483.8,34.3,18.0,7.199999999999999,23.0,2026
+CMP021,2025-06-04,COM023,Paiement en ligne,Sensibilisation terrain,1535490.0,14727,2845,1290,Administration partenaire,Ogou-3,Ogou,Plateaux,81561,86.0,531.7,29.6,4.0,5.8,19.7,2024
+CMP022,2026-01-04,COM030,Paiement en ligne,SMS,526131.0,13646,2210,472,Prestataire,Kpélé-2,Kpélé,Plateaux,92296,28.7,213.0,99.0,35.0,12.5,65.3,2026
+CMP023,2025-09-24,COM100,Paiement en ligne,Radio,1167612.0,9903,3167,586,Togo AI Lab,Cinkassé-3,Cinkassé,Savanes,174468,46.1,506.6,99.0,27.1,14.2,80.5,2024
+CMP024,2025-07-08,COM001,Accompagnement usagers,SMS,2925333.0,12821,653,311,Togo AI Lab,Golfe-1,Golfe,Maritime,27696,30.8,487.0,63.8,26.7,9.2,56.3,2024
+CMP025,2025-10-05,COM035,Sensibilisation e-services,Radio,2551651.0,588,145,15,Togo AI Lab,Amou-4,Amou,Plateaux,81591,77.8,145.2,27.2,1.3,9.0,23.8,2026
+CMP026,2026-09-29,COM026,Paiement en ligne,Télévision,3800830.0,11066,2970,1099,Administration partenaire,Kloto-3,Kloto,Plateaux,88890,26.3,0.9,69.9,12.2,10.3,51.7,2024
+CMP027,2026-01-14,COM078,Paiement en ligne,Sensibilisation terrain,762977.0,16386,906,441,Collectivité locale,Assoli-1,Assoli,Kara,53737,49.6,454.5,44.6,15.6,4.6,38.5,2024
+CMP028,2026-06-03,COM083,Paiement en ligne,SMS,2531007.0,10249,2799,1202,Collectivité locale,Tône-1,Tône,Savanes,54254,53.9,54.7,60.0,15.5,11.7,36.7,2025
+CMP029,2025-07-11,COM085,Paiement en ligne,Réseaux sociaux,1237029.0,16643,4210,872,Collectivité locale,Tône-3,Tône,Savanes,27608,59.6,258.8,56.0,21.0,8.0,47.8,2025
+CMP030,2025-04-21,COM015,Sensibilisation e-services,Sensibilisation terrain,3073129.0,13467,5037,1287,Togo AI Lab,Zio-1,Zio,Maritime,140269,34.6,274.5,99.0,23.9,12.5,79.6,2025
+CMP031,2025-03-07,COM070,Création de compte,SMS,4067778.0,3843,354,204,Collectivité locale,Dankpen-3,Dankpen,Kara,108585,57.3,479.9,75.9,10.4,9.5,41.8,2026
+CMP032,2026-04-02,COM099,Création de compte,SMS,1042872.0,5956,1145,165,Togo AI Lab,Cinkassé-2,Cinkassé,Savanes,46736,44.4,166.4,67.0,27.4,10.6,43.9,2024
+CMP033,2026-04-29,COM019,Accompagnement usagers,Télévision,2434827.0,4295,466,58,Collectivité locale,Avé-2,Avé,Maritime,150290,86.3,422.3,37.6,15.1,5.6,33.6,2026
+CMP034,2025-04-06,COM093,Sensibilisation e-services,Réseaux sociaux,1778129.0,5837,1503,303,Prestataire,Kpendjal-3,Kpendjal,Savanes,89028,36.5,332.5,42.8,17.4,5.3,19.0,2025
+CMP035,2025-05-24,COM059,Sensibilisation e-services,SMS,3256424.0,11852,2213,1426,Administration partenaire,Blitta-3,Blitta,Centrale,138662,15.6,405.2,41.4,14.1,5.4,4.6,2025
+CMP036,2025-07-14,COM054,Sensibilisation e-services,SMS,1881684.0,7837,911,369,Prestataire,Tchamba-1,Tchamba,Centrale,113145,81.0,580.0,66.1,24.9,9.8,56.3,2024
+CMP037,2025-05-02,COM043,Sensibilisation e-services,Télévision,4462983.0,7592,2039,736,Administration partenaire,Haho-3,Haho,Plateaux,30197,81.8,380.1,81.0,22.4,10.4,46.0,2025
+CMP038,2025-08-30,COM034,Sécurité numérique,SMS,2581019.0,8096,2443,1558,Prestataire,Amou-3,Amou,Plateaux,144753,85.1,405.7,67.9,21.0,6.7,54.9,2024
+CMP039,2025-09-14,COM013,Paiement en ligne,SMS,896072.0,10033,419,280,Collectivité locale,Yoto-2,Yoto,Maritime,130431,32.1,601.5,57.7,26.5,8.8,43.7,2024
+CMP040,2025-11-11,COM014,Sécurité numérique,Radio,3150807.0,1997,490,232,Prestataire,Yoto-3,Yoto,Maritime,163224,49.7,602.0,56.7,23.5,7.1,60.5,2024
+CMP041,2026-08-02,COM044,Sécurité numérique,Radio,2998740.0,13483,5011,1267,Prestataire,Tchaoudjo-1,Tchaoudjo,Centrale,175849,82.1,395.1,57.7,19.7,5.0,31.9,2026
+CMP042,2025-03-29,COM023,Sécurité numérique,SMS,2402728.0,14081,2841,1672,Administration partenaire,Ogou-3,Ogou,Plateaux,81561,86.0,531.7,29.6,4.0,5.8,19.7,2024
+CMP043,2025-06-17,COM098,Paiement en ligne,Réseaux sociaux,3969797.0,793,124,39,Collectivité locale,Cinkassé-1,Cinkassé,Savanes,166171,73.0,576.2,59.2,18.1,7.8,49.7,2025
+CMP044,2025-10-05,COM024,Paiement en ligne,SMS,3414462.0,12325,1429,776,Prestataire,Kloto-1,Kloto,Plateaux,37269,43.5,311.3,70.2,17.9,13.6,28.8,2024
+CMP045,2025-05-02,COM096,Sensibilisation e-services,Radio,3885495.0,5988,826,183,Togo AI Lab,Tandjouaré-2,Tandjouaré,Savanes,78184,38.6,540.0,37.7,5.6,7.8,31.7,2026
+CMP046,2026-06-12,COM045,Sensibilisation e-services,Télévision,2175181.0,9953,2268,555,Administration partenaire,Tchaoudjo-2,Tchaoudjo,Centrale,134537,71.7,12.9,72.4,7.3,2.4,24.7,2025
+CMP047,2026-09-30,COM061,Sensibilisation e-services,Sensibilisation terrain,2304437.0,6477,2218,1147,Togo AI Lab,Kozah-2,Kozah,Kara,176547,83.9,308.4,23.6,1.7,5.0,35.1,2025
+CMP048,2025-07-02,COM036,Création de compte,SMS,1001179.0,11054,3931,955,Prestataire,Wawa-1,Wawa,Plateaux,101640,29.8,166.5,66.4,30.8,7.7,45.9,2025
+CMP049,2025-10-22,COM006,Sensibilisation e-services,Radio,2100608.0,5448,1817,1040,Collectivité locale,Lacs-3,Lacs,Maritime,81658,42.6,512.9,82.2,14.8,14.2,36.1,2026
+CMP050,2026-03-15,COM016,Sécurité numérique,Radio,101592.0,12435,1603,892,Collectivité locale,Zio-2,Zio,Maritime,32356,31.6,583.4,39.8,3.8,6.9,34.6,2025
+CMP051,2026-01-26,COM086,Sensibilisation e-services,Radio,843328.0,2812,1008,462,Collectivité locale,Oti-1,Oti,Savanes,69401,56.4,552.1,65.1,23.5,8.1,53.8,2026
+CMP052,2026-11-15,COM024,Création de compte,SMS,4016216.0,7550,2503,366,Collectivité locale,Kloto-1,Kloto,Plateaux,37269,43.5,311.3,70.2,17.9,13.6,28.8,2024
+CMP053,2026-06-27,COM012,Sensibilisation e-services,Sensibilisation terrain,898633.0,16790,4947,1083,Administration partenaire,Yoto-1,Yoto,Maritime,143229,11.3,63.8,59.5,9.7,5.1,33.9,2024
+CMP054,2025-11-25,COM094,Paiement en ligne,SMS,322286.0,2444,743,269,Togo AI Lab,Kpendjal-4,Kpendjal,Savanes,40249,16.2,468.4,75.6,28.8,7.6,70.7,2026
+CMP055,2026-10-13,COM067,Paiement en ligne,Sensibilisation terrain,312467.0,7654,2203,335,Togo AI Lab,Binah-5,Binah,Kara,158378,74.9,549.0,52.0,11.3,7.6,43.0,2025
+CMP056,2025-03-09,COM007,Sensibilisation e-services,Sensibilisation terrain,394282.0,15079,5390,2061,Administration partenaire,Lacs-4,Lacs,Maritime,110723,41.6,398.6,77.2,11.7,11.5,53.1,2025
+CMP057,2025-09-26,COM072,Paiement en ligne,Sensibilisation terrain,2777984.0,14279,2267,831,Administration partenaire,Dankpen-5,Dankpen,Kara,177822,34.5,305.1,43.1,10.2,4.2,28.6,2025
+CMP058,2026-01-04,COM031,Sécurité numérique,Télévision,1774677.0,9768,1475,423,Collectivité locale,Kpélé-3,Kpélé,Plateaux,120878,22.4,15.0,42.6,13.9,3.2,39.6,2025
+CMP059,2025-03-07,COM006,Paiement en ligne,Sensibilisation terrain,2646706.0,10903,1364,757,Prestataire,Lacs-3,Lacs,Maritime,81658,42.6,512.9,82.2,14.8,14.2,36.1,2026
+CMP060,2025-11-18,COM079,Paiement en ligne,Réseaux sociaux,465105.0,17324,4997,946,Administration partenaire,Assoli-2,Assoli,Kara,77652,76.9,361.5,59.5,27.0,5.1,55.9,2024
+CMP061,2025-04-20,COM038,Création de compte,SMS,1670822.0,7602,2775,515,Collectivité locale,Wawa-3,Wawa,Plateaux,88652,44.6,145.5,73.9,25.3,8.3,60.2,2024
+CMP062,2026-09-14,COM084,Paiement en ligne,Sensibilisation terrain,329097.0,13643,1970,828,Administration partenaire,Tône-2,Tône,Savanes,38761,76.1,551.0,75.4,13.4,7.1,36.5,2024
+CMP063,2026-05-26,COM064,Accompagnement usagers,Réseaux sociaux,1923029.0,4439,1168,718,Collectivité locale,Binah-2,Binah,Kara,110101,80.4,500.2,62.5,19.5,7.3,2.8,2025
+CMP064,2026-03-19,COM020,Accompagnement usagers,Sensibilisation terrain,2961183.0,1775,79,26,Administration partenaire,Avé-3,Avé,Maritime,75885,53.7,6.8,63.7,20.5,7.9,71.1,2024
+CMP065,2025-02-22,COM014,Création de compte,SMS,443532.0,16223,3753,1746,Prestataire,Yoto-3,Yoto,Maritime,163224,49.7,602.0,56.7,23.5,7.1,60.5,2024
+CMP066,2026-08-30,COM096,Création de compte,Télévision,1052640.0,5359,993,408,Administration partenaire,Tandjouaré-2,Tandjouaré,Savanes,78184,38.6,540.0,37.7,5.6,7.8,31.7,2026
+CMP067,2025-11-26,COM020,Sécurité numérique,Réseaux sociaux,1713838.0,5523,1247,840,Prestataire,Avé-3,Avé,Maritime,75885,53.7,6.8,63.7,20.5,7.9,71.1,2024
+CMP068,2026-06-14,COM098,Création de compte,Réseaux sociaux,4075607.0,9327,1468,962,Togo AI Lab,Cinkassé-1,Cinkassé,Savanes,166171,73.0,576.2,59.2,18.1,7.8,49.7,2025
+CMP069,2026-10-12,COM087,Sécurité numérique,Télévision,2106127.0,4500,698,123,Prestataire,Oti-2,Oti,Savanes,148472,52.2,180.3,59.7,6.1,3.6,48.7,2026
+CMP070,2025-09-08,COM052,Création de compte,Sensibilisation terrain,1104674.0,14221,4201,557,Collectivité locale,Sotouboua-4,Sotouboua,Centrale,144871,51.2,425.1,69.4,25.6,7.7,54.3,2024
+CMP071,2026-05-12,COM075,Sensibilisation e-services,Radio,2175181.0,2332,808,198,Collectivité locale,Bassar-3,Bassar,Kara,98858,21.6,396.5,39.1,3.0,1.0,6.0,2024
+CMP072,2025-06-12,COM059,Sensibilisation e-services,Télévision,462291.0,16095,4747,2233,Administration partenaire,Blitta-3,Blitta,Centrale,138662,15.6,405.2,41.4,14.1,5.4,4.6,2025
+CMP073,2025-08-02,COM015,Sensibilisation e-services,Réseaux sociaux,3112834.0,9953,2732,995,Prestataire,Zio-1,Zio,Maritime,140269,34.6,274.5,99.0,23.9,12.5,79.6,2025
+CMP074,2025-10-15,COM072,Sensibilisation e-services,Réseaux sociaux,2097875.0,-100,786,471,Collectivité locale,Dankpen-5,Dankpen,Kara,177822,34.5,305.1,43.1,10.2,4.2,28.6,2025
+CMP075,2026-07-08,COM017,Création de compte,Réseaux sociaux,2219734.0,-100,2388,621,Prestataire,Zio-3,Zio,Maritime,83120,39.7,348.5,82.2,31.4,7.5,74.6,2024
+CMP076,2026-02-09,COM036,Sécurité numérique,Radio,2925252.0,13721,1686,877,Togo AI Lab,Wawa-1,Wawa,Plateaux,101640,29.8,166.5,66.4,30.8,7.7,45.9,2025
+CMP077,2026-04-12,COM004,Sensibilisation e-services,SMS,1550157.0,1120,299,42,Togo AI Lab,Lacs-1,Lacs,Maritime,63356,24.6,271.7,53.2,13.1,3.4,32.4,2025
+CMP078,2025-08-18,COM075,Création de compte,Réseaux sociaux,2343769.0,10136,3689,479,Administration partenaire,Bassar-3,Bassar,Kara,98858,21.6,396.5,39.1,3.0,1.0,6.0,2024
+CMP079,2025-09-22,COM004,Accompagnement usagers,SMS,419760.0,16815,6252,3073,Administration partenaire,Lacs-1,Lacs,Maritime,63356,24.6,271.7,53.2,13.1,3.4,32.4,2025
+CMP080,2025-08-09,COM038,Création de compte,Radio,4082419.0,-100,3923,2191,Prestataire,Wawa-3,Wawa,Plateaux,88652,44.6,145.5,73.9,25.3,8.3,60.2,2024
+CMP081,2025-11-18,COM046,Accompagnement usagers,Sensibilisation terrain,4435226.0,16237,4877,1914,Collectivité locale,Tchaoudjo-3,Tchaoudjo,Centrale,40466,13.2,79.4,90.3,17.6,8.0,34.5,2025
+CMP082,2026-11-27,COM045,Sensibilisation e-services,Réseaux sociaux,2294564.0,17365,4576,1753,Prestataire,Tchaoudjo-2,Tchaoudjo,Centrale,134537,71.7,12.9,72.4,7.3,2.4,24.7,2025
+CMP083,2026-02-08,COM080,Création de compte,Télévision,1398959.0,8542,2971,1258,Administration partenaire,Assoli-3,Assoli,Kara,141472,39.6,127.3,59.3,22.5,10.3,24.7,2025
+CMP084,2025-06-29,COM047,Sensibilisation e-services,Radio,3978630.0,9831,1676,266,Collectivité locale,Tchaoudjo-4,Tchaoudjo,Centrale,80035,11.9,321.3,46.8,5.7,0.5,5.9,2025
+CMP085,2025-11-15,COM031,Sécurité numérique,Radio,4182343.0,13253,2652,1158,Prestataire,Kpélé-3,Kpélé,Plateaux,120878,22.4,15.0,42.6,13.9,3.2,39.6,2025
+CMP086,2025-09-27,COM074,Création de compte,Sensibilisation terrain,1593144.0,8662,1504,346,Togo AI Lab,Bassar-2,Bassar,Kara,143037,18.8,588.3,45.8,21.7,7.1,46.7,2024
+CMP087,2025-08-15,COM091,Création de compte,SMS,1879004.0,13598,3991,1322,Togo AI Lab,Kpendjal-1,Kpendjal,Savanes,19405,8.7,408.5,22.2,5.2,5.3,5.2,2026
+CMP088,2026-02-23,COM052,Sensibilisation e-services,Télévision,909881.0,17032,4448,2315,Togo AI Lab,Sotouboua-4,Sotouboua,Centrale,144871,51.2,425.1,69.4,25.6,7.7,54.3,2024
+CMP089,2025-12-06,COM076,Sécurité numérique,SMS,2874344.0,8560,1752,839,Collectivité locale,Bassar-4,Bassar,Kara,62630,54.5,297.4,38.8,18.8,6.4,4.9,2025
+CMP090,2026-06-25,COM074,Création de compte,Radio,1751212.0,6864,1846,1044,Togo AI Lab,Bassar-2,Bassar,Kara,143037,18.8,588.3,45.8,21.7,7.1,46.7,2024
